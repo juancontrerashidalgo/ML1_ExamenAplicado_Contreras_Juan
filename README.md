@@ -1,6 +1,6 @@
 # ML1_ExamenAplicado_Contreras_Juan
 
-Examen aplicado de **Machine Learning I** (Ingeniería en Inteligencia Artificial, Universidad Mayor).
+Examen aplicado de **Machine Learning I** Sesion: tIIAD1008-01 (Ingeniería en Inteligencia Artificial, Universidad Mayor).
 Estudiante: Juan Contreras Hidalgo, Rut: 20.600.105-4 · Docente: Danilo Alberto Gómez.
 
 ## Dataset
