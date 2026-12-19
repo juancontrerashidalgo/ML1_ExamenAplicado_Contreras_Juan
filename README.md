@@ -1,7 +1,7 @@
 # ML1_ExamenAplicado_Contreras_Juan
 
 Examen aplicado de **Machine Learning I** (Ingeniería en Inteligencia Artificial, Universidad Mayor).
-Estudiante: Juan Contreras · Docente: Danilo Alberto Gómez.
+Estudiante: Juan Contreras Hidalgo, Rut: 20.600.105-4 · Docente: Danilo Alberto Gómez.
 
 ## Dataset
 
