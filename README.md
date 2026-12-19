@@ -54,8 +54,9 @@ Ejecutar todas las celdas en orden (Kernel → Restart & Run All). La ejecución
 
 ## Video
 
-Enlace al video (máx. 8 minutos): **[PEGAR AQUÍ EL ENLACE]**
+Enlace al video: **https://drive.google.com/file/d/14dDCYjV-9ptzppNvEuS-GBm5vNNpjp54/view?usp=sharing**
 
 ## Declaración de uso de IA generativa
 
-En este trabajo se usó IA generativa (Claude, de Anthropic) como apoyo para estructurar el notebook, generar y revisar código en Python y redactar las interpretaciones en Markdown. Revisé los resultados, las decisiones y las conclusiones, y asumo la responsabilidad sobre el contenido entregado.
+En este trabajo utilicé IA generativa (Claude, de Anthropic) para la verificacion del código y en la redacción de las interpretaciones. La elección del dataset, la revisión de los resultados, la preparación del repositorio y la grabación del video fueron realizadas por mí, y asumo la responsabilidad sobre el contenido entregado.
+
